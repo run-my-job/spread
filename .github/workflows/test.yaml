@@ -1,17 +1,9 @@
 name: Test spread
 
-on:
-  push:
-    branches:
-    - master
-  pull_request:
-    branches:
-    - master
-
-
+on: push
 jobs:
   run-tests:
-    runs-on: self-hosted
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
